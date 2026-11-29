@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти — Barberry Яремче</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Barberry<span>Яремче</span></a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link" data-i18n="nav_home">Головна</a>
+                <a href="about.html" class="nav-link" data-i18n="nav_about">Про нас</a>
+                <a href="services.html" class="nav-link" data-i18n="nav_services">Меню та послуги</a>
+                <a href="gallery.html" class="nav-link" data-i18n="nav_gallery">Галерея</a>
+                <a href="contacts.html" class="nav-link active" data-i18n="nav_contacts">Контакти</a>
+            </nav>
+            <div class="header-actions">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="uk">UA</button>
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <button class="burger-btn" id="burgerBtn" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 data-i18n="contacts_page_title">Контакти</h1>
+                <p data-i18n="contacts_page_subtitle">Чекаємо на вас у нашому кафе та суші-барі</p>
+            </div>
+        </section>
+
+        <section class="section contacts-section">
+            <div class="container contacts-grid">
+                <div class="contacts-info">
+                    <h2 data-i18n="contacts_h2">Як нас знайти</h2>
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <h4 data-i18n="contact_addr_title">Адреса</h4>
+                            <p>вул. Володимира Івасюка, 3, Яремче, Івано-Франківська область, Україна, 78500</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <div>
+                            <h4 data-i18n="contact_phone_title">Телефон</h4>
+                            <p><a href="tel:+380665092931">+380 66 509 2931</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">🕒</span>
+                        <div>
+                            <h4 data-i18n="contact_hours_title">Графік роботи</h4>
+                            <p data-i18n="contact_hours_val">Пн-Нд: 10:00 - 21:00</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">🌐</span>
+                        <div>
+                            <h4 data-i18n="contact_social_title">Соціальні мережі</h4>
+                            <p><a href="https://www.instagram.com/barberry.yaremche/" target="_blank" rel="noopener">Instagram @barberry.yaremche</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-action">
+                        <a href="https://maps.google.com/?q=Volodymyra+Ivasiuka+St,+3,+Yaremche,+Ivano-Frankivsk+Oblast,+Ukraine,+78500" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="btn_map">Відкрити у Google Maps</a>
+                    </div>
+                </div>
+                <div class="contacts-map">
+                    <div class="map-placeholder">
+                        <div class="map-card-box">
+                            <h3 data-i18n="map_box_title">Barberry у Яремче</h3>
+                            <p>вул. Володимира Івасюка, 3</p>
+                            <a href="https://maps.google.com/?q=Volodymyra+Ivasiuka+St,+3,+Yaremche,+Ivano-Frankivsk+Oblast,+Ukraine,+78500" target="_blank" rel="noopener" class="btn btn-outline" data-i18n="btn_map_route">Прокласти маршрут</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="logo footer-logo">Barberry<span>Яремче</span></a>
+                <p data-i18n="footer_desc">Затишне кафе та суші-бар у серці Карпат.</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_nav_title">Навігація</h4>
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">Про нас</a></li>
+                    <li><a href="services.html" data-i18n="nav_services">Меню та послуги</a></li>
+                    <li><a href="gallery.html" data-i18n="nav_gallery">Галерея</a></li>
+                    <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_contacts_title">Контакти</h4>
+                <p>вул. Володимира Івасюка, 3, Яремче</p>
+                <p>Телефон: <a href="tel:+380665092931">+380 66 509 2931</a></p>
+                <p data-i18n="footer_hours">Пн-Нд: 10:00 - 21:00</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container text-center">
+                <p>&copy; 2025 Barberry Yaremche. <span data-i18n="footer_rights">Всі права захищені.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
