@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню та послуги — Barberry Яремче</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Barberry<span>Яремче</span></a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link" data-i18n="nav_home">Головна</a>
+                <a href="about.html" class="nav-link" data-i18n="nav_about">Про нас</a>
+                <a href="services.html" class="nav-link active" data-i18n="nav_services">Меню та послуги</a>
+                <a href="gallery.html" class="nav-link" data-i18n="nav_gallery">Галерея</a>
+                <a href="contacts.html" class="nav-link" data-i18n="nav_contacts">Контакти</a>
+            </nav>
+            <div class="header-actions">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="uk">UA</button>
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <button class="burger-btn" id="burgerBtn" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 data-i18n="services_page_title">Наше меню</h1>
+                <p data-i18n="services_page_subtitle">Кава, суші, роли та десерти у Яремчі</p>
+            </div>
+        </section>
+
+        <section class="section menu-section">
+            <div class="container">
+                <div class="menu-featured-img text-center">
+                    <img src="images/photo-05.jpg" alt="Кава і десерт у кафе" loading="lazy">
+                    <p class="img-caption" data-i18n="cap_photo_05">Капучино у білій чашці та тістечко у формі кавового зерна на білому блюдці</p>
+                </div>
+
+                <div class="menu-container">
+                    <div class="menu-category">
+                        <h3 data-i18n="cat_drinks">Напої</h3>
+                        <div class="menu-items-list">
+                            <div class="menu-item">
+                                <span class="item-name" data-i18n="item_cappuccino">Капучино</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price">55 грн</span>
+                            </div>
+                            <div class="menu-item">
+                                <span class="item-name" data-i18n="item_latte">Лате</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price">65 грн</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-category">
+                        <h3 data-i18n="cat_sushi">Суші та роли</h3>
+                        <div class="menu-items-list">
+                            <div class="menu-item">
+                                <span class="item-name" data-i18n="item_philadelphia">Філадельфія класична</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price">240 грн</span>
+                            </div>
+                            <div class="menu-item">
+                                <span class="item-name" data-i18n="item_california">Рол Каліфорнія з лососем</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price">210 грн</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-category">
+                        <h3 data-i18n="cat_desserts">Десерти</h3>
+                        <div class="menu-items-list">
+                            <div class="menu-item">
+                                <span class="item-name" data-i18n="item_fridy">Фріді-десерт</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price">95 грн</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="logo footer-logo">Barberry<span>Яремче</span></a>
+                <p data-i18n="footer_desc">Затишне кафе та суші-бар у серці Карпат.</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_nav_title">Навігація</h4>
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">Про нас</a></li>
+                    <li><a href="services.html" data-i18n="nav_services">Меню та послуги</a></li>
+                    <li><a href="gallery.html" data-i18n="nav_gallery">Галерея</a></li>
+                    <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_contacts_title">Контакти</h4>
+                <p>вул. Володимира Івасюка, 3, Яремче</p>
+                <p>Телефон: <a href="tel:+380665092931">+380 66 509 2931</a></p>
+                <p data-i18n="footer_hours">Пн-Нд: 10:00 - 21:00</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container text-center">
+                <p>&copy; 2025 Barberry Yaremche. <span data-i18n="footer_rights">Всі права захищені.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
